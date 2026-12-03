@@ -157,3 +157,19 @@ ChatGPT helped organize and draft this plan and its test ideas using my existing
 - **Evidence of fixes:** [Spacing commit](https://github.com/cf344/is117-ai-career-portfolio/commit/70ac35a2806ae90e1682ac39cd5f892dc1c9d45d) and [résumé download fix](https://github.com/cf344/is117-ai-career-portfolio/commit/c0ef8de89943c3a055112d9e3b790efc6ca84886).
 - **Issue:** [#1 — Peer review feedback](https://github.com/cf344/is117-ai-career-portfolio/issues/1).
 - **Status:** Student retest passed for all three checks; reviewer retry remains outstanding. Do not close until reviewer confirmation.
+
+
+## Build A/B
+
+Updated December 3, 2026.
+
+- [Version A — simple layout](https://cf344.github.io/is117-ai-career-portfolio/version-a.html)
+- [Version B — project-focused layout](https://cf344.github.io/is117-ai-career-portfolio/version-b.html)
+- [Source repository](https://github.com/cf344/is117-ai-career-portfolio)
+- Setup: static HTML/CSS in docs/ on main, published through GitHub Pages.
+- [Peer review #2](https://github.com/cf344/is117-ai-career-portfolio/issues/2): reviewer preferred B and reported broken résumé links. Both source links were corrected. Commits ecd2147 and 5b2eadd add live Off Hours links, contribution and AI-use disclosures, and implemented/planned distinctions.
+- Independent source review: both project descriptions, group contribution, repository destinations, profile URLs and responsive CSS present. All three repositories confirmed public. Live rendering, PDF download, LinkedIn access and mobile behavior require manual verification after changes.
+- Same tasks for both layouts: locate both projects, identify individual contribution, open project and portfolio repositories, download and open résumé, open GitHub and LinkedIn profiles, check mobile layout.
+- Final manual test results: pending recording after latest changes.
+- Launch direction: Version B proposed because projects are more prominent and peer feedback favors it; final student confirmation pending. Keep both versions published.
+- Reviewer retry: pending; keep issue #2 open until follow-up.
