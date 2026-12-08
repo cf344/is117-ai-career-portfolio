@@ -170,6 +170,28 @@ Updated December 3, 2026.
 - [Peer review #2](https://github.com/cf344/is117-ai-career-portfolio/issues/2): reviewer preferred B and reported broken résumé links. Both source links were corrected. Commits ecd2147 and 5b2eadd add live Off Hours links, contribution and AI-use disclosures, and implemented/planned distinctions.
 - Independent source review: both project descriptions, group contribution, repository destinations, profile URLs and responsive CSS present. All three repositories confirmed public. Live rendering, PDF download, LinkedIn access and mobile behavior require manual verification after changes.
 - Same tasks for both layouts: locate both projects, identify individual contribution, open project and portfolio repositories, download and open résumé, open GitHub and LinkedIn profiles, check mobile layout.
-- Final manual test results: pending recording after latest changes.
+- Final testing evidence: see December 7 results below; unverified browser checks remain explicitly identified.
 - Launch direction: Version B proposed because projects are more prominent and peer feedback favors it; final student confirmation pending. Keep both versions published.
 - Reviewer retry: pending; keep issue #2 open until follow-up.
+
+### Final A/B testing results — December 7, 2026
+
+| Check | Version A | Version B | Evidence |
+| --- | --- | --- | --- |
+| Off Hours case study | Pass | Pass | Source review; student reported pass |
+| Morrow Beauty Studio case study | Pass | Pass | Source review; student reported pass |
+| Individual contributions | Pass | Pass | Source review; student reported pass |
+| Off Hours live website | Pass | Pass | Student confirmed after link visibility fix |
+| Off Hours repository | Pass | Pass | Public repository verified; student reported pass |
+| Morrow repository | Pass | Pass | Public repository verified; student reported pass |
+| Portfolio repository | Pass | Pass | Public repository verified; student reported pass |
+| Morrow live website | URL verified | URL verified | Live opening not separately confirmed |
+| Résumé PDF | Student reported pass | File and URL verified; earlier student pass | PDF exists with valid header; latest B download not separately reported |
+| GitHub profile | URL verified | Student reported pass | Profile URL checked; latest A browser result not separately reported |
+| LinkedIn profile | Student reported pass | Student reported pass | Independent browser access unavailable |
+| Mobile layout | Student reported pass | Student reported pass | Responsive CSS verified; independent device test unavailable |
+| Internal navigation | Pass (source) | Pass (source) | All local anchors have matching IDs |
+| Dedicated case study pages and career research | Pass (source) | Pass (source) | Linked files exist; live rendering not independently verified |
+| AI assistance disclosure | Pass (source) | Pass (source) | Present in both layouts |
+
+Student-reported results above reflect the submitted-in-chat testing selections and subsequent Off Hours confirmation; they are not a claim that every test was repeated after the latest deployment. The Off Hours link was made more prominent in commits [099c316](https://github.com/cf344/is117-ai-career-portfolio/commit/099c316de71d97705c5fb2a676e2c57ed2caf50d) and [dcf2acd](https://github.com/cf344/is117-ai-career-portfolio/commit/dcf2acd47f3e93faeba13192e13740892aacc683). The student confirmed it works afterward. Independent AI-assisted source inspection found no missing internal link targets or incorrect known project destinations. Live browser and device checks were not independently completed. Reviewer retry and final launch choice confirmation remain pending.
