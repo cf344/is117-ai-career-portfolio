@@ -199,3 +199,19 @@ Student-reported results above reflect the submitted-in-chat testing selections 
 ### Final layout decision — December 7, 2026
 
 I selected [Version B](https://cf344.github.io/is117-ai-career-portfolio/version-b.html) because its project-focused layout makes my work easier to find and inspect, and the peer feedback supported this choice. Version A remains published for comparison. I requested reviewer retesting in [Issue #2](https://github.com/cf344/is117-ai-career-portfolio/issues/2#issuecomment-7504521775); the issue remains open pending confirmation.
+
+
+### Latest browser retest status — December 7, 2026
+
+| Check | Latest student-reported retest |
+| --- | --- |
+| Version A | Passed |
+| Version B | Passed |
+| Morrow Beauty Studio website | Passed |
+| Résumé PDF opens | Passed |
+| LinkedIn profile | Passed |
+| Portfolio case study | Passed |
+| Off Hours case study | Passed |
+| Morrow case study | Passed |
+
+The student confirmed all eight final browser checks passed on December 7, 2026, superseding earlier pending statuses. These are student-reported browser results, not independent AI browser verification. No failures were reported. Reviewer retry remains pending.
