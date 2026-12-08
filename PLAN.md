@@ -215,3 +215,33 @@ I selected [Version B](https://cf344.github.io/is117-ai-career-portfolio/version
 | Morrow case study | Passed |
 
 The student confirmed all eight final browser checks passed on December 7, 2026, superseding earlier pending statuses. These are student-reported browser results, not independent AI browser verification. No failures were reported. Reviewer retry remains pending.
+
+## Improve — Peer Review, Fix, and Retest
+
+Updated December 7, 2026. This section records the **Improve** checkpoint, building on the prior Build A/B work rather than duplicating it.
+
+### Working portfolio and evidence
+
+- **Chosen final layout:** [Version B — project-focused layout](https://cf344.github.io/is117-ai-career-portfolio/version-b.html), because it makes the projects and contribution evidence more visible and the peer reviewer preferred it.
+- **Alternative retained for comparison:** [Version A](https://cf344.github.io/is117-ai-career-portfolio/version-a.html).
+- **Source repository and setup:** [cf344/is117-ai-career-portfolio](https://github.com/cf344/is117-ai-career-portfolio); static HTML/CSS in `docs/` on `main`, published using GitHub Pages.
+- **Classmate feedback and retest request:** [GitHub Issue #2](https://github.com/cf344/is117-ai-career-portfolio/issues/2); [student response and retry request](https://github.com/cf344/is117-ai-career-portfolio/issues/2#issuecomment-7504521775).
+- **Earlier A/B evidence and student-reported final test results:** [Build A/B section](#build-ab).
+
+### What the reviewer observed
+
+The classmate compared both published versions. They could find Off Hours and its source repository in both and found the résumé buttons, but reported that **the résumé PDF link returned 404 in both layouts**, preventing the download/open check. They preferred Version B because the selected projects were more prominent. The peer explicitly noted that they did not complete full manual mobile and browser/PDF-open testing.
+
+### Decision, change, and rationale
+
+- **Fix rather than defer:** I corrected the résumé download destinations in both versions to point to the existing PDF in the repository instead of the broken GitHub Pages root path. A working résumé link matters for the career audience; this was the main concrete issue blocking the reviewer. See [résumé correction commit ecd2147](https://github.com/cf344/is117-ai-career-portfolio/commit/ecd21476483d93d0b07346ea8602b30749d2737e) and the linked discussion in [Issue #2](https://github.com/cf344/is117-ai-career-portfolio/issues/2).
+- **Improve discoverability and clarity:** I made the [Off Hours working website](https://cf344.github.io/is117-brand-studio/) easier to locate and clarified Morrow Beauty Studio, my individual contribution, and what was done with AI assistance. See commits [5b2eadd](https://github.com/cf344/is117-ai-career-portfolio/commit/5b2eaddcfcbdc109439a639a8ebcc6fc8629ec9d), [099c316](https://github.com/cf344/is117-ai-career-portfolio/commit/099c316de71d97705c5fb2a676e2c57ed2caf50d), and [dcf2acd](https://github.com/cf344/is117-ai-career-portfolio/commit/dcf2acd47f3e93faeba13192e13740892aacc683).
+- **Keep both versions, choose B:** Version A remains live as comparison evidence; Version B is my chosen final layout because visitors can find projects more quickly. No further redesign was needed to address the reported PDF problem.
+
+### Repeated checks and reviewer retry
+
+The student reported on December 7 that **Version A, Version B, the Morrow live website, résumé PDF opening, LinkedIn, and the three case-study pages all passed** in a final browser retest. The earlier A/B test table records the repository/profile/mobile/source checks, AI disclosure, and internal navigation evidence. These are student-reported results; not independently observed AI browser tests. The student still needs to ensure the target role, their part in Morrow, all three repository links, dates, and finished-versus-planned descriptions remain accurate before final presentation.
+
+**Reviewer retry status: requested, not yet confirmed.** The student asked their classmate in [Issue #2](https://github.com/cf344/is117-ai-career-portfolio/issues/2#issuecomment-7504521775) to repeat the same tasks after the fixes, including opening both layouts and the PDF. At the last issue check, no follow-up reviewer result was posted. Leave the issue open until the classmate confirms the retry. If the reviewer remains unavailable, contact Professor Williams, as required by the assignment, and document the outreach here rather than claiming peer confirmation.
+
+**Career reflection:** Full reflection belongs privately in Canvas, not the public repository. Group case-study descriptions distinguish personal contributions from teammates' work and should be updated at the existing case-study URL if the group work changes.
